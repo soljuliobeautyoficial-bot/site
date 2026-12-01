@@ -52,6 +52,8 @@ const GALERIA = [
   { src: "img/trança.jpeg",            cat: "Penteados",    titulo: "Trança" },
   { src: "img/ponytailcomtranca.jpeg", cat: "Penteados",    titulo: "Ponytail com trança" },
   { src: "img/penteado.jpeg",          cat: "Penteados",    titulo: "Penteado" },
+  { src: "img/penteado5.jpeg",         cat: "Penteados",    titulo: "Penteado" },
+  { src: "img/penteado6.jpeg",         cat: "Penteados",    titulo: "Penteado" },
   { src: "img/escovamodelada.jpeg",    cat: "Escova",       titulo: "Escova modelada" },
   { src: "img/semipreso.jpeg",         cat: "Penteados",    titulo: "Semi preso" },
   { src: "img/sombracelha.jpeg",       cat: "Sobrancelhas", titulo: "Sobrancelha" },
